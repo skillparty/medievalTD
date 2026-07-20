@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=3 uid="uid://cmvy55gbo2uwk"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/round_manager.gd" id="2_rm"]
+[ext_resource type="Script" path="res://scripts/grilla_combate.gd" id="3_gr"]
+[ext_resource type="Script" path="res://scripts/rey.gd" id="4_rey"]
+[ext_resource type="Script" path="res://scripts/gestor_oleadas.gd" id="5_go"]
+[ext_resource type="Script" path="res://scripts/gestor_construccion.gd" id="6_gc"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="RoundManager" type="Node" parent="."]
+script = ExtResource("2_rm")
+
+[node name="GrillaCombate" type="Node2D" parent="."]
+script = ExtResource("3_gr")
+
+[node name="ContenedorUnidades" type="Node2D" parent="."]
+
+[node name="ContenedorTorres" type="Node2D" parent="."]
+
+[node name="ContenedorEnemigos" type="Node2D" parent="."]
+
+[node name="Rey" type="Node2D" parent="."]
+position = Vector2(216, 648)
+script = ExtResource("4_rey")
+
+[node name="GestorOleadas" type="Node" parent="."]
+script = ExtResource("5_go")
+
+[node name="GestorConstruccion" type="Node" parent="."]
+script = ExtResource("6_gc")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(216, 336)
+zoom = Vector2(0.85, 0.85)
